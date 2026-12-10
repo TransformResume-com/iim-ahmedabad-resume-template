@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-ahmedabad-resume-template?ref=github)
 
-![IIM ahmedabad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20988-65c3-73fd-9569-e0e60b45086e/1796188253296.webp)
+![IIM ahmedabad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20988-65c3-73fd-9569-e0e60b45086e/1796188253296.webp)
 
 [Download the sample PDF](iim-ahmedabad-resume-template.pdf)
 
